@@ -54,3 +54,18 @@ console.log(arrayFromMapKeys); // ['new year', 'birthday', 'female day', 'cosmon
 console.log(arrayFromMapValues); // [ 31.12, 12.01, 8.03, 12.04, 9.05 ]
 // Очень удобно. Понять бы только зачем нужны эти мапы
 // Суть понятна - ключи и значения любых типов, простая и быстрая работа с ними. Может еще не сталкивался с необходимостью
+
+// В качестве упражнения - вот функция, которая меняет местами ключи и значения в map
+const numMap = new Map([
+  [1, "one"],
+  [2, "two"],
+  [3, "three"],
+  [4, "four"],
+  [5, "five"],
+]);
+
+function keysValueSwap(map) {
+  return new Map([...map].map((item) => item.reverse()));
+}
+
+console.log(keysValueSwap(numMap));
